@@ -1,0 +1,24 @@
+name: flutter_weather_bd
+description: "Abhawa BD — a beautiful Bangladesh weather app built with Flutter and the free Open-Meteo API (no API key needed)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.9
+  http: ^1.6.0
+  provider: ^6.1.5+1
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
